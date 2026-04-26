@@ -418,6 +418,16 @@ FodyWeavers.xsd
 # Local History for Visual Studio Code
 .history/
 
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wmv
+*.flv
+*.m4v
+
 # Built Visual Studio Code Extensions
 *.vsix
 
